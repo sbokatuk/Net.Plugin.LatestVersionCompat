@@ -12,7 +12,7 @@
     <SingleProject>true</SingleProject>
     <GeneratePackageOnBuild>True</GeneratePackageOnBuild>
     
-    <Version>8.0.2</Version>
+    <Version>8.0.3</Version>
     <RootNamespace>Plugin.LatestVersion</RootNamespace>
     <AssemblyName>Plugin.LatestVersion</AssemblyName>
     <AssemblyVersion>0.1.0.0</AssemblyVersion>
@@ -21,7 +21,7 @@
     <!-- NuGet package info -->
     <PackageId>Net.Plugin.LatestVersion</PackageId>
     <Title>LatestVersion Plugin for Xamarin and Windows</Title>
-    <PackageVersion>8.0.2</PackageVersion>
+    <PackageVersion>$(Version)</PackageVersion>
     <Authors>s.bokatuk</Authors>
     <Owners>s.bokatuk</Owners>
     <PackageLicenseFile>LICENSE.txt</PackageLicenseFile>
@@ -46,12 +46,12 @@
   </PropertyGroup>
 
   <ItemGroup Condition="$([MSBuild]::GetTargetPlatformIdentifier('$(TargetFramework)')) == 'ios'">
-    <PackageReference Include="System.Json" Version="4.7.1" />
+    <PackageReference Include="System.Json" Version="4.8.0" />
   </ItemGroup>
 
   <ItemGroup Condition="$([MSBuild]::GetTargetPlatformIdentifier('$(TargetFramework)')) == 'android'">
-    <PackageReference Include="HtmlAgilityPack" Version="1.11.43" />
-    <PackageReference Include="Jurassic" Version="3.2.6" />
+    <PackageReference Include="HtmlAgilityPack" Version="1.13.1" />
+    <PackageReference Include="Jurassic" Version="3.2.9" />
   </ItemGroup>
 
   <ItemGroup>
