@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TestFramework Condition="'$(TestFramework)' == ''">net8.0</TestFramework>
+    <TargetFramework>$(TestFramework)</TargetFramework>
+    <OutputType>Exe</OutputType>
+    <ApplicationId>com.sbokatuk.latestversion.test</ApplicationId>
+    <ApplicationVersion>1</ApplicationVersion>
+    <ApplicationDisplayVersion>1.2.3</ApplicationDisplayVersion>
+    <RestoreAdditionalProjectSources>$(MSBuildThisFileDirectory)../../artifacts</RestoreAdditionalProjectSources>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Net.Plugin.LatestVersion" Version="[8.0.3]" />
+  </ItemGroup>
+</Project>

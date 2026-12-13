@@ -4,6 +4,10 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](http://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.html).
 
+## 8.0.3
+
+The Android store lookup uses HtmlAgilityPack 1.13.1 and Jurassic 3.2.9. The iOS lookup uses System.Json 4.8.0. This release also includes the neutral .NET 8 platform detection fix from master.
+
 ## [2.1.0] - 2021-04-15
 
 ### Added
